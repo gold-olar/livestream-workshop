@@ -1,0 +1,4 @@
+# Basic MediaMTX configuration
+paths:
+  webcam:
+    source: publisher   
