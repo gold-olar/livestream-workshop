@@ -8,6 +8,12 @@ webrtcAllowOrigin: '*' # allow all origins ---on localhost o!
 api: yes
 apiAddress: :9997  # Change port if needed (default is :9997)
 
+authInternalUsers:
+- user: admin_user
+  pass: strong_password_here
+  permissions:
+    - action: read
+    - action: publish
 
 paths:
   webcam:
