@@ -1,8 +1,13 @@
 # Basic MediaMTX configuration
 webrtc: yes
 webrtcAddress: :8889
-webrtcEncryption: no  # localhost only!
-webrtcAllowOrigin: '*'
+webrtcEncryption: no  # on localhost only!
+webrtcAllowOrigin: '*' # allow all origins ---on localhost o!
+
+# Enable HTTP server for web interface and API
+api: yes
+apiAddress: :9997  # Change port if needed (default is :9997)
+
 
 paths:
   webcam:
@@ -10,5 +15,7 @@ paths:
   camera1:
     source: rtsp://192.168.100.202:8554/stream
     sourceOnDemand: yes
+  mjpg_stream:
+   source: publisher
 
  
