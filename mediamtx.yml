@@ -7,4 +7,8 @@ webrtcAllowOrigin: '*'
 paths:
   webcam:
     source: publisher
+  camera1:
+    source: rtsp://192.168.100.202:8554/stream
+    sourceOnDemand: yes
+
  
