@@ -1,4 +1,4 @@
-# Basic MediaMTX configuration
+# Basic MediaMTX configuration\
 webrtc: yes
 webrtcAddress: :8889
 webrtcEncryption: no  # on localhost only!
@@ -15,6 +15,11 @@ authInternalUsers:
     - action: read
     - action: publish
 
+authMethod: jwt
+authJWTJWKS: http://localhost:3000/jwks-path 
+authJWTClaimKey: mediamtx_permissions
+authJWTInHTTPQuery: true   
+
 paths:
   webcam:
     source: publisher
@@ -23,5 +28,7 @@ paths:
     sourceOnDemand: yes
   mjpg_stream:
    source: publisher
+  camera_two:
+    source: rtsp://192.168.100.202:8554/stream
+    sourceOnDemand: yes
 
- 
