@@ -8,6 +8,11 @@ webrtcAllowOrigin: '*' # allow all origins ---on localhost o!
 api: yes
 apiAddress: :9997  # Change port if needed (default is :9997)
 
+metrics: yes
+metricsAddress: :9998
+metricsEncryption: no  # For localhost only
+metricsAllowOrigin: '*'
+
 authInternalUsers:
 - user: admin_user
   pass: strong_password_here
@@ -18,7 +23,10 @@ authInternalUsers:
 authMethod: jwt
 authJWTJWKS: http://localhost:3000/jwks-path 
 authJWTClaimKey: mediamtx_permissions
-authJWTInHTTPQuery: true   
+authJWTInHTTPQuery: true
+authJWTExclude:
+  - action: api 
+  - action: metrics
 
 paths:
   webcam:
