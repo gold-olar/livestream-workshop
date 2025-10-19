@@ -1,4 +1,10 @@
 # Basic MediaMTX configuration
+webrtc: yes
+webrtcAddress: :8889
+webrtcEncryption: no  # localhost only!
+webrtcAllowOrigin: '*'
+
 paths:
   webcam:
-    source: publisher   
+    source: publisher
+ 
